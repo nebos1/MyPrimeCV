@@ -10,6 +10,64 @@
     row-gap: 1.75rem;
 }
 
+.site-footer {
+    grid-column: 1 / -1;
+    padding: 1rem 0;
+    border-top: 1px solid #dedfd9;
+    color: #46575a;
+}
+
+.site-footer-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.35rem 1rem;
+}
+
+.site-footer small {
+    font-weight: 700;
+}
+
+.site-footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.85rem;
+}
+
+.site-footer a {
+    position: relative;
+    padding: 0.35rem 0;
+    color: #182528;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-footer a::after {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0.2rem;
+    height: 1px;
+    background: currentColor;
+    content: "";
+    pointer-events: none;
+    transform: scaleX(0);
+    transform-origin: right center;
+    transition: transform 220ms ease;
+}
+
+.site-footer a:is(:hover, :focus-visible)::after {
+    transform: scaleX(1);
+    transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-footer a::after {
+        transition: none;
+    }
+}
+
 @media (max-width: 76rem) {
     .site-layout {
         grid-template-columns: minmax(0, 0.92fr) minmax(24rem, 1.08fr);

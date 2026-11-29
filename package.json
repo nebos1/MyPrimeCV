@@ -7,7 +7,11 @@
         "preview": "vite preview"
     },
     "author": "nebos1",
-    "license": "ISC",
+    "license": "PolyForm-Noncommercial-1.0.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/nebos1/MyPrimeCV.git"
+    },
     "type": "commonjs",
     "dependencies": {
         "@vitejs/plugin-react": "^6.0.3",

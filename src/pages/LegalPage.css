@@ -1,0 +1,38 @@
+.legal-page {
+    grid-column: 1 / -1;
+    width: min(100%, 44rem);
+    margin-inline: auto;
+    padding-block: clamp(1.5rem, 5vw, 4rem) 2rem;
+    color: #182528;
+}
+
+.legal-page h1 {
+    margin-bottom: 2rem;
+    font: 700 clamp(2.25rem, 6vw, 3.5rem) / 1.1 Georgia, "Times New Roman", serif;
+}
+
+.legal-page section {
+    margin-bottom: 1.75rem;
+}
+
+.legal-page h2 {
+    margin-bottom: 0.45rem;
+    font-size: 1.2rem;
+}
+
+.legal-page p {
+    margin-bottom: 0.7rem;
+    color: #46575a;
+    line-height: 1.65;
+}
+
+.legal-page a {
+    color: #176b62;
+    text-underline-offset: 0.15em;
+}
+
+.legal-page ul {
+    margin: 0.75rem 0;
+    padding-inline-start: 1.25rem;
+    line-height: 1.8;
+}

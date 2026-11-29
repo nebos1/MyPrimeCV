@@ -52,3 +52,7 @@ Choose from twelve templates with working editors:
 
 
 > **Tip:** Clearing browser data can remove locally saved documents. Export a backup to keep a copy.
+
+## License
+
+MyPrimeCV is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE). Third-party components and assets retain their own licenses.

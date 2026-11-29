@@ -651,39 +651,30 @@
     transform: translateY(0);
 }
 
-.home-footer-section {
-    display: flex;
-    grid-column: 1 / -1;
-    align-items: center;
-    min-height: 20rem;
+.site-footer.home-footer-section {
     width: 100vw;
-    margin-right: calc(50% - 50vw);
-    margin-left: calc(50% - 50vw);
-    padding: 4rem 0;
+    margin-inline: calc(50% - 50vw);
+    padding: clamp(2rem, 5vw, 3.5rem) 0 0.9rem;
+    border-top: 0;
     color: #182528;
     background: #f1c75b;
 }
 
-.home-footer-section div {
-    width: min(calc(100% - 3rem), 76rem);
-    margin: 0 auto;
+.home-footer-section .site-footer-inner {
+    width: min(calc(100% - clamp(1rem, 4vw, 3rem)), 76rem);
+    margin-inline: auto;
 }
 
-.home-footer-section span {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    color: #176b62;
-    font-size: 0.78rem;
-    font-weight: 850;
-    text-transform: uppercase;
+.home-footer-section .site-footer-details {
+    margin-top: clamp(1.4rem, 4vw, 2.6rem);
+    padding-top: 0.55rem;
+    border-top: 1px solid rgb(24 37 40 / 20%);
 }
 
-.home-footer-section h5 {
-    max-width: 48rem;
+.home-footer-content h2 {
     margin-top: 0.8rem;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 3.35rem;
+    font-size: clamp(0.875rem, 4.25vw, 3.35rem);
     font-weight: 700;
     line-height: 1.08;
 }
@@ -859,8 +850,7 @@
     .home-templates-showcase h2,
     .home-process-copy h3,
     .home-freedom-copy h3,
-    .home-faq-section h4,
-    .home-footer-section h5 {
+    .home-faq-section h4 {
         font-size: 2.35rem;
     }
 
@@ -901,14 +891,6 @@
         padding: 1.25rem 0;
     }
 
-    .home-footer-section {
-        min-height: 16rem;
-        padding: 3rem 0;
-    }
-
-    .home-footer-section div {
-        width: min(calc(100% - 1.5rem), 76rem);
-    }
 }
 
 @media (max-width: 36rem) {
@@ -956,8 +938,7 @@
     .home-templates-showcase h2,
     .home-process-copy h3,
     .home-freedom-copy h3,
-    .home-faq-section h4,
-    .home-footer-section h5 {
+    .home-faq-section h4 {
         font-size: 2rem;
     }
 
@@ -969,9 +950,6 @@
         font-size: 0.86rem;
     }
 
-    .home-footer-section div {
-        width: min(calc(100% - 1rem), 23.5rem);
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {

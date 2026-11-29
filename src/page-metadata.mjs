@@ -11,6 +11,14 @@ export const PageMetadata = {
         description: "Explore MyPrimeCV templates, choose a layout for your resume, and customize your CV with a live preview. Download your finished CV as a PDF for free.",
         index: true,
     },
+    "/terms-of-service": {
+        title: "Terms of Service | MyPrimeCV",
+        description: "Terms for using the MyPrimeCV CV and motivation letter builder.",
+    },
+    "/privacy-policy": {
+        title: "Privacy Policy | MyPrimeCV",
+        description: "How MyPrimeCV handles documents, browser storage and technical data.",
+    },
     "/workspace": { title: "My Workspace | MyPrimeCV" },
     "/dashboard": { title: "My Workspace | MyPrimeCV" },
     "/favorites": { title: "Favorites | MyPrimeCV" },

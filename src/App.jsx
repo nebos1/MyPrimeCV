@@ -9,9 +9,14 @@ import MotivationLetters from "./pages/folder-storage/folder-motivation-letters/
 import Resumes from "./pages/folder-storage/folder-resumes/resumes";
 import Trash from "./pages/folder-storage/trash/trash";
 import NotFound from "./pages/NotFound";
+import LegalPage from "./pages/LegalPage";
 function App() {
     const currentPage = window.location.pathname;
     const currentHash = window.location.hash;
+    const pagePath = currentPage.replace(/\/+$/, "");
+    if (pagePath === "/terms-of-service" || pagePath === "/privacy-policy") {
+        return <LegalPage path={pagePath} />;
+    }
     if (
         currentPage === "/workspace" ||
         currentPage === "/workspace/" ||

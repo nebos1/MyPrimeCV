@@ -27,10 +27,24 @@
     padding: 0.85rem 1.1rem;
     border-radius: 0.5rem;
     color: #ffffff;
-    background: #27383b;
+    background: #c94036;
     text-decoration: none;
+    transition:
+        background 160ms ease,
+        transform 160ms ease;
 }
 
 .not-found-content a:hover {
-    background: #c94036;
+    background: #27383b;
+    transform: translateY(-0.0625rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .not-found-content a {
+        transition: none;
+    }
+
+    .not-found-content a:hover {
+        transform: none;
+    }
 }

@@ -8,11 +8,10 @@ function GoToCVTemplates() {
 function HomePage() {
     const [openQuestion, setOpenQuestion] = useState(0);
     useEffect(() => {
-        if (window.location.hash === "#why-free") {
+        const section = window.location.hash.slice(1);
+        if (["why-free", "faq", "site-footer"].includes(section)) {
             window.requestAnimationFrame(() => {
-                document.getElementById("why-free")?.scrollIntoView({
-                    behavior: "smooth",
-                });
+                document.getElementById(section)?.scrollIntoView();
             });
         }
     }, []);
@@ -47,8 +46,16 @@ function HomePage() {
     } else {
         atsQuestionClassName = "home-faq-questions";
     }
+    const footerContent = (
+        <div className="home-footer-content">
+            <span className="site-intro-label">
+                <Icons.CheckCircleLucideIcon className="site-intro-icon" /> Ready when you are
+            </span>
+            <h2>Make something you are proud to send!</h2>
+        </div>
+    );
     return (
-        <MainNavbarShell>
+        <MainNavbarShell footerContent={footerContent}>
             <section className="home-hero">
                 <span className="site-intro-label">
                     <Icons.CircleCheckLucideIcon className="site-intro-icon" /> Free from first edit to final PDF
@@ -251,7 +258,7 @@ function HomePage() {
                 </div>
             </section>
 
-            <section className="home-faq-section">
+            <section id="faq" className="home-faq-section">
                 <div className="home-faq-section-intro">
                     <span className="site-intro-label">
                         <Icons.CheckCircleLucideIcon className="site-intro-icon" /> Good to know
@@ -318,15 +325,6 @@ function HomePage() {
                 </aside>
             </section>
 
-            <footer className="home-footer-section">
-                <div>
-                    <span className="site-intro-label">
-                        <Icons.CheckCircleLucideIcon className="site-intro-icon" />
-                        Ready when you are
-                    </span>
-                    <h5>Make something you are proud to send!</h5>
-                </div>
-            </footer>
         </MainNavbarShell>
     );
 }
